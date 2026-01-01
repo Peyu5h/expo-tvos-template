@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "template",
+    "slug": "template",
+    "version": "1.0.0",
+    "scheme": "",
+    "userInterfaceStyle": "dark",
+    "orientation": "landscape",
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0a"
+    },
+    "plugins": [
+      [
+        "@react-native-tvos/config-tv",
+        {
+          "androidTVBanner": "./assets/images/adaptive-icon.png"
+        }
+      ],
+      "expo-router"
+    ],
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "package": "com.peyu5h.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#0a0a0a"
+      },
+      "splash": {
+        "image": "./assets/images/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#0a0a0a"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.peyu5h.app",
+      "splash": {
+        "image": "./assets/images/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#0a0a0a"
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "newArchEnabled": true,
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
